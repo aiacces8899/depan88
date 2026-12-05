@@ -2,7 +2,7 @@
     "use strict";
 
     const BANNER_IMAGE_URL =
-        "https://www.image2url.com/r2/default/images/1792834668610-fde50979-efc6-4236-a3af-49cf4662b8d9.png";
+        "https://www.image2url.com/r2/default/images/1796433995189-65da6c2a-5b2a-4f80-9ee2-4e48abc548d1.png";
 
     const BANNER_LINK_URL =
         "https://linknewshortener-ai88.com/guide-betting-game  ";
