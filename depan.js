@@ -32,7 +32,7 @@
     logoApk: "https://www.image2url.com/r2/default/images/1793081025495-e9d0f056-7179-4594-84ff-372fc034df81.png",
 
     // BANNER BUKTI JP
-    bannerJP: "https://plcl.me/images/W7UAH.png",
+    bannerJP: "https://www.image2url.com/r2/default/images/1798072668415-d1a008d7-78ea-4de8-8a6c-b5572ec7cfba.png",
 
     // LINK BUKTI JP
     buktiJP: "https://linknewshortener-ai88.com/bukti-jp"
